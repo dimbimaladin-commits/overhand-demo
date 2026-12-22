@@ -33,8 +33,8 @@ document.addEventListener('click',ev=>{
   document.querySelectorAll('.frames img').forEach((img,i)=>img.classList.toggle('current',i===slide))
   $('#slideNo').textContent='0'+(slide+1);$('#track').style.setProperty('--pos',(slide+1)/3*100+'%')
  }
- if('video'in d)show('<video aria-label="Как выбрать группу" controls playsinline autoplay muted src="./assets/guide.webm?v=3"></video>',true)
- if(d.photo)show(`<img alt="ИИ-иллюстрация к проекту OVERHAND" src="./assets/${d.photo}.png">`,true)
+ if('video'in d)show('<video aria-label="Как выбрать группу" controls playsinline autoplay muted src="./assets/guide.webm?v=4"></video>',true)
+ if(d.photo)show(`<img alt="${d.photo==='team'?'Команда юных спортсменов':'Юный спортсмен в красных перчатках'}" src="./assets/${d.photo}.png">`,true)
  if(d.gym){map?.clear();choose(d.gym)}
  if(d.map)choose(d.map)
  if(d.book)signup(d.book)

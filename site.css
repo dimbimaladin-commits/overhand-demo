@@ -83,9 +83,7 @@ h2{font-size:clamp(36px,4.2vw,70px);letter-spacing:-.035em;line-height:1.09}
 .split p{margin:20px 0;color:#515158;max-width:60ch}
 .textLink{color:#d92427;border-bottom:1px solid currentColor;font-weight:800}
 .textLink:hover{color:#151515}
-.split figure{position:relative}
 .split img{height:clamp(350px,32vw,520px);border-radius:8px;object-position:70% center}
-figcaption{position:absolute;bottom:12px;right:14px;color:#e9e9ea;text-shadow:0 0 6px black;font-size:12px}
 .training{margin-top:100px;grid-template-columns:1.1fr 1fr}
 .training img{object-position:87% center}
 .training h2,.questions .kicker{margin-bottom:28px}
