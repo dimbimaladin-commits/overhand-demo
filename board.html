@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#111215">
+  <title>Табло · OVERHAND</title>
+  <link rel="icon" href="./mark.svg?v=2">
+  <link rel="stylesheet" href="./admin.css">
+  <link rel="stylesheet" href="./desk.css">
+  <script type="module" src="./desk.js"></script>
+</head>
+<body class="td-board">
+  <main id="tv"><div class="tv-load">Подключаемся к площадке…</div></main>
+  <dialog id="tv-share" aria-labelledby="share-title">
+    <button type="button" aria-label="Закрыть" autofocus>×</button>
+    <h2 id="share-title"></h2>
+    <img alt="QR-код табло" width="360" height="360">
+    <p></p>
+  </dialog>
+</body>
+</html>

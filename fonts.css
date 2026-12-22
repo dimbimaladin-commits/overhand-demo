@@ -1,0 +1,5 @@
+@font-face{font-family:oswald;src:url(./assets/oswald-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-03FF,U+2000-FFFF}
+@font-face{font-family:oswald;src:url(./assets/oswald-cyrillic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:manrope;src:url(./assets/manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-03FF,U+2000-FFFF}
+@font-face{font-family:manrope;src:url(./assets/manrope-cyrillic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0400-052F,U+2116}
+:root{--body:Manrope,Arial,sans-serif;--display:Oswald,Impact,sans-serif}

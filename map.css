@@ -1,0 +1,68 @@
+.oh-map {
+  position:relative; isolation:isolate; overflow:hidden; overflow:clip;
+  width:100%; height:100%; background:#e4e7e5; color:#151619;
+  font:500 13px/1.2 var(--body, Arial, sans-serif); cursor:grab; user-select:none;
+  touch-action:pan-y pinch-zoom; border-radius:inherit
+}
+.oh-map.oh-dragging { cursor:grabbing }
+.oh-map.oh-map-magnified { touch-action:pinch-zoom }
+.oh-map img.oh-map-base {
+  position:absolute; inset:0 auto auto 0; max-width:none; max-height:none;
+  pointer-events:none; z-index:-1; border-radius:0
+}
+.oh-map .oh-cities span,.oh-map-label {
+  position:absolute; transform:translate(-50%,-50%); white-space:nowrap; pointer-events:none;
+}
+.oh-map .oh-cities span {
+  color:#545d62; text-shadow:0 0 3px #fff,0 0 4px #fff,0 0 5px #fff;
+  font-weight:750; font-size:12px; letter-spacing:.02em
+}
+.oh-map .oh-cities span:first-child { font-size:15px; color:#454d52 }
+.oh-map-label {
+  background:white; padding:7px 10px; border-radius:6px; box-shadow:0 2px 6px #0001;
+  font-size:12px; color:#141518; font-weight:750; z-index:2
+}
+.oh-map button {
+  appearance:none; border:none; display:grid; place-items:center;
+  background:white; border-radius:8px; padding:0; margin:0;
+  width:40px; height:40px; color:#151619; cursor:pointer;
+  font:500 23px/1 Arial,sans-serif; min-height:0; min-width:0;
+  box-shadow:0 2px 7px #14151920;
+}
+.oh-map :focus-visible { outline:3px solid #0074b0; outline-offset:2px }
+.oh-map .oh-map-home { position:absolute; top:12px; left:12px; z-index:4 }
+.oh-map .oh-map-zoom { position:absolute; bottom:30px; right:12px; display:grid; gap:4px; z-index:4 }
+.oh-map button:disabled { color:#878e96; cursor:default; opacity:.86 }
+.oh-map .oh-map-zoom button:not(:disabled):hover,.oh-map .oh-map-home:hover { background:#151619; color:white }
+.oh-map button.oh-map-pin {
+  box-shadow:none; position:absolute; background:none; padding:0; transform:translate(-50%,-50%);
+  width:44px; height:44px; font:800 14px/1 var(--body,Arial,sans-serif);
+  --pin-color:#151619; border-radius:50%; touch-action:manipulation; z-index:1
+}
+.oh-map button.oh-map-pin[aria-pressed=true] { --pin-color:#ed292b; z-index:3 }
+.oh-map-pin i {
+  display:block; height:2px; position:absolute; left:50%; top:calc(50% - 1px);
+  transform-origin:0 50%; pointer-events:none; background:var(--pin-color)
+}
+.oh-map-pin i:after {
+  content:""; position:absolute; top:-2px; right:-3px; width:6px; height:6px;
+  border-radius:50%; background:inherit
+}
+.oh-map-pin span {
+  box-sizing:border-box; position:relative; width:34px; height:34px; border-radius:50%;
+  display:grid; place-items:center; background:var(--pin-color); color:white;
+  border:2px solid white; box-shadow:0 2px 6px #12131935; transition:transform .15s;
+}
+.oh-map-pin[aria-pressed=true] span { box-shadow:0 0 0 5px #ed292b30,0 2px 6px #12131935; transform:scale(1.09) }
+.oh-map-pin:hover span { transform:scale(1.13) }
+.oh-map-source {
+  position:absolute; z-index:5; bottom:0; right:0; background:#fffe;
+  color:#495057; display:flex; flex-wrap:wrap; gap:4px; padding:3px 6px;
+  font:10px/1.2 Arial,sans-serif; letter-spacing:0; border-top-left-radius:5px;
+}
+.oh-map .oh-map-source a { color:inherit; font:inherit; text-decoration:none; text-transform:none }
+.oh-map .oh-map-source a:hover { text-decoration:underline }
+@media (prefers-reduced-motion:reduce) { .oh-map-pin span { transition:none } }
+
+.mapHint{font-size:14px;color:#c5c6cb;margin:0 0 17px}
+.oh-origin{position:absolute;background:#2763c7;width:16px;height:16px;border:3px solid white;box-shadow:0 0 0 6px #2663ce30,0 1px 5px #0003;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
